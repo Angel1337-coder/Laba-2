@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u041B\u0430\u0431\u044B\\Laba 2\\Laba 2 zad 5.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA72D1E8-913B-4FAC-B5F7-F28B84B13B70}|Laba 2 zad 5.2\\Laba 2 zad 5.2.vcxproj|D:\\\u041B\u0430\u0431\u044B\\Laba 2\\Laba 2 zad 5.2\\Laba 2 zad 5.2\\Laba 2 zad 5.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FA72D1E8-913B-4FAC-B5F7-F28B84B13B70}|Laba 2 zad 5.2\\Laba 2 zad 5.2.vcxproj|solutionrelative:Laba 2 zad 5.2\\Laba 2 zad 5.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Laba 2 zad 5.2.cpp",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B\\Laba 2\\Laba 2 zad 5.2\\Laba 2 zad 5.2\\Laba 2 zad 5.2.cpp",
+              "RelativeDocumentMoniker": "Laba 2 zad 5.2\\Laba 2 zad 5.2.cpp",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B\\Laba 2\\Laba 2 zad 5.2\\Laba 2 zad 5.2\\Laba 2 zad 5.2.cpp",
+              "RelativeToolTip": "Laba 2 zad 5.2\\Laba 2 zad 5.2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-08T14:34:36.645Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
